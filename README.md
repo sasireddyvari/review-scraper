@@ -2,11 +2,10 @@
 
 Flask-based product review extraction with sample product CSV files.
 
-**Status:** Application prototype.
+## Implemented capabilities
 
-## Problem and approach
-
-Separates review collection from downstream analysis and provides a simple web interface.
+- Developed a Flask application for collecting and presenting product reviews.
+- Included extracted review datasets for downstream analysis.
 
 ## Architecture / workflow
 
@@ -16,7 +15,7 @@ Product query → page retrieval and parsing → extracted reviews → Flask pre
 
 ## Advantages and trade-offs
 
-Separates review collection from downstream analysis and provides a simple web interface. Use only authorized sources and respect site terms and rate limits. External pages and legacy dependencies may have changed.
+Use authorized sources and respect site terms and rate limits. External page changes can affect extraction.
 
 ## Repository structure
 
@@ -24,4 +23,4 @@ Separates review collection from downstream analysis and provides a simple web i
 
 ## Installation and usage
 
-Use an isolated Python environment, review the historical requirements and run `python flask_app.py` after checking the configuration.
+Use an isolated Python environment, review the requirements and run `python flask_app.py` after checking the configuration.

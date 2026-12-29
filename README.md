@@ -1,20 +1,35 @@
-# Introduction 
-TODO: Give a short introduction of your project. Let this section explain the objectives or the motivation behind this project. 
+# Product Review Scraper
 
-# Getting Started
-TODO: Guide users through getting your code up and running on their own system. In this section you can talk about:
-1.	Installation process
-2.	Software dependencies
-3.	Latest releases
-4.	API references
+Flask-based product review extraction with sample product CSV files.
 
-# Build and Test
-TODO: Describe and show how to build your code and run the tests. 
+**Status:** Application prototype.
 
-# Contribute
-TODO: Explain how other users and developers can contribute to make your code better. 
+## Problem and approach
 
-If you want to learn more about creating good readme files then refer the following [guidelines](https://docs.microsoft.com/en-us/azure/devops/repos/git/create-a-readme?view=azure-devops). You can also seek inspiration from the below readme files:
-- [ASP.NET Core](https://github.com/aspnet/Home)
-- [Visual Studio Code](https://github.com/Microsoft/vscode)
-- [Chakra Core](https://github.com/Microsoft/ChakraCore)
+Separates review collection from downstream analysis and provides a simple web interface.
+
+## Architecture / workflow
+
+```text
+Product query → page retrieval and parsing → extracted reviews → Flask presentation
+```
+
+## Advantages and trade-offs
+
+Separates review collection from downstream analysis and provides a simple web interface. Use only authorized sources and respect site terms and rate limits. External pages and legacy dependencies may have changed; no current integration benchmark is established.
+
+## Repository structure
+
+`flask_app.py` — application; `templates/`, `static/` — UI; `requirements.txt` — dependencies; product CSVs — sample results.
+
+## Installation and usage
+
+Use an isolated Python environment, review the historical requirements and run `python flask_app.py` after checking the configuration.
+
+## Testing and benchmarks
+
+Use only authorized sources and respect site terms and rate limits. External pages and legacy dependencies may have changed; no current integration benchmark is established.
+
+## License
+
+No explicit license file was identified in the repository root. Public visibility does not establish permission to reuse the code.

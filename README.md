@@ -16,7 +16,7 @@ Product query → page retrieval and parsing → extracted reviews → Flask pre
 
 ## Advantages and trade-offs
 
-Separates review collection from downstream analysis and provides a simple web interface. Use only authorized sources and respect site terms and rate limits. External pages and legacy dependencies may have changed; no current integration benchmark is established.
+Separates review collection from downstream analysis and provides a simple web interface. Use only authorized sources and respect site terms and rate limits. External pages and legacy dependencies may have changed.
 
 ## Repository structure
 
@@ -25,11 +25,3 @@ Separates review collection from downstream analysis and provides a simple web i
 ## Installation and usage
 
 Use an isolated Python environment, review the historical requirements and run `python flask_app.py` after checking the configuration.
-
-## Testing and benchmarks
-
-Use only authorized sources and respect site terms and rate limits. External pages and legacy dependencies may have changed; no current integration benchmark is established.
-
-## License
-
-No explicit license file was identified in the repository root. Public visibility does not establish permission to reuse the code.
